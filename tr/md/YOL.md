@@ -1115,7 +1115,7 @@ OEIS A007051, (3^n + 1)/2. <https://oeis.org/A007051>
 
 L. Jiu, C. Vignat, On binomial identities in arbitrary bases, J. Integer Sequences 19 (2016). <https://arxiv.org/abs/1602.04149>
 
-M. S. Islam ve arkadaşları, Generating binomial coefficients in a row of Pascal's triangle from extensions of powers of eleven, Heliyon (2022). <https://arxiv.org/abs/2005.14490>
+M. S. Islam, M. R. Islam, M. S. Hossan, M. H. Kibria, Generating binomial coefficients in a row of Pascal's triangle from extensions of powers of eleven, Heliyon 8 (2022), sayı 11, e11651. <https://doi.org/10.1016/j.heliyon.2022.e11651>, ön baskı <https://arxiv.org/abs/2005.14490>
 
 Legendre formülü. <https://en.wikipedia.org/wiki/Legendre%27s_formula>
 
